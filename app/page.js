@@ -118,7 +118,12 @@ export default function Home() {
       </main>
 
       <footer>
-        <p>BCA Tuition &mdash; Helping students excel since 2026</p>
+        <div className="footer-content">
+          <p className="footer-text">Interested for a class?</p>
+          <a href="https://wa.me/919288657188" target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
+            💬 Contact us
+          </a>
+        </div>
       </footer>
     </>
   );
